@@ -1,0 +1,6 @@
+# ADJ Technologies Website — Python Dependencies
+# Install with:  pip install -r requirements.txt
+
+flask>=3.0.0
+flask-cors>=4.0.0
+flask-mail>=0.10.0
