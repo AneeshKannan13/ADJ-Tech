@@ -1,6 +1,3 @@
-# ADJ Technologies Website — Python Dependencies
-# Install with:  pip install -r requirements.txt
-
 absl-py==2.3.1
 annotated-types==0.7.0
 anyio==4.8.0
@@ -28,8 +25,8 @@ et_xmlfile==2.0.0
 executing==2.2.0
 fastapi==0.115.11
 filelock==3.19.1
-Flask==3.1.2
-flask-cors==6.0.5
+Flask==3.1.1
+flask-cors==6.0.1
 Flask-Mail==0.10.0
 flatbuffers==25.12.19
 fonttools==4.59.0
